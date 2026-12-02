@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Function Engineering offers mechanical design and engineering services for product development. It works with clients in consumer electronics, computing, mobile, medical, robotics, sporting goods, industrial equipment, transportation and research to solve mechanical problems, create intellectual property and support production ramp‑up. The firm provides capabilities ranging from conceptual design and feasibility studies to detailed part design, rapid prototyping, analysis, and manufacturing support.
+Function Engineering provides mechanical design and engineering services for product development across a wide range of industries, including consumer electronics, computing and networking, mobile, medical, robotics, household, entertainment, sporting goods, commercial and industrial equipment, and transportation. Founded in 1987, the company has participated in thousands of client programs, offering concept design through production ramp support. It has collaborated with notable partners such as Halo Sport, delivering innovative wearable devices and advanced engineering solutions.
 
-**Areas:** Engineering · Mechanical Design · Product Development · Industrial Services · Consulting
+**Areas:** Company · Engineering · Mechanical Design · Product Development · Services
 
 ## Function Engineering on APIs.io
 
